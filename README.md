@@ -1,6 +1,6 @@
 # Prosper AI
 
-Prosper AI is a personal finance coach that turns budgeting questions and receipt images into structured information, calculates savings targets, and recalls preferences across requests. This repository contains the Python version of my MSAI 633 course project at the University of Maryland.
+Prosper AI is a personal finance coach that turns budgeting questions and receipt images into structured information, calculates savings targets, and recalls preferences across requests.
 
 ## How it works
 
